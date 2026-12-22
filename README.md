@@ -5,7 +5,7 @@
 <br />
 <br />
 
-[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-7-38bdf8?style=for-the-badge)](README.md#catalog-overview)
+[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-8-38bdf8?style=for-the-badge)](README.md#catalog-overview)
 [![Categories](https://img.shields.io/badge/Categories-6-818cf8?style=for-the-badge)](README.md#browse-by-category)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-fbbf24?style=for-the-badge)](CONTRIBUTING.md)
@@ -41,6 +41,7 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 | **[Freefall](https://github.com/walidboulanouar/freefall)** | AI Agents & Desktop | Swift / SwiftUI, Python | ![Stars](https://img.shields.io/github/stars/walidboulanouar/freefall?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/ai-agents/freefall.md) |
 | **[JailbreakSkill](https://github.com/BattleWen/JailbreakSkill)** | AI Safety & Red-Teaming | Python 3.11+ | ![Stars](https://img.shields.io/github/stars/BattleWen/JailbreakSkill?style=flat-square&color=38bdf8) | Research | [Read guide →](./tools/ai-safety/jailbreakskill.md) |
 | **[Meilisearch](https://github.com/meilisearch/meilisearch)** | Search & Data Infra | Rust (`milli`, LMDB) | ![Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=flat-square&color=38bdf8) | MIT (core) | [Read guide →](./tools/search-data/meilisearch.md) |
+| **[NVIDIA NOCA](https://github.com/NVIDIA/NOCA)** | AI Agents & Desktop | Go CLI, Python (OpenShell) | ![Stars](https://img.shields.io/github/stars/NVIDIA/NOCA?style=flat-square&color=38bdf8) | Apache-2.0 | [Read guide →](./tools/ai-agents/noca.md) |
 | **[OpenTick](https://github.com/RitOnchain/opentick)** | Finance & Systems | Anthropic Rattle, Canvas | ![Stars](https://img.shields.io/github/stars/RitOnchain/opentick?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/finance-systems/opentick.md) |
 | **[simdjson](https://github.com/simdjson/simdjson)** | Performance & Core | C++ (SIMD, single-header) | ![Stars](https://img.shields.io/github/stars/simdjson/simdjson?style=flat-square&color=38bdf8) | Apache-2.0 / MIT | [Read guide →](./tools/performance-core/simdjson.md) |
 | **[Watchexec](https://github.com/watchexec/watchexec)** | Design & Dev Tools | Rust (CLI + crates) | ![Stars](https://img.shields.io/github/stars/watchexec/watchexec?style=flat-square&color=38bdf8) | Apache-2.0 | [Read guide →](./tools/design-dev/watchexec.md) |
@@ -181,9 +182,27 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 
 ---
 
+### 8. NVIDIA NOCA — *Secure, Sandboxed Computer-Use Agents*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/NVIDIA/NOCA/main/docs/architecture.svg" alt="NVIDIA NOCA architecture diagram" width="100%" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>Run AI agents across isolated desktops, browsers, and terminals.</strong> Separates the Go credential router, <strong>OpenShell</strong> agent sandbox, and target VM controllers.<br /><br />
+      • Planner / Executor / Assessor roles built on <strong>Pydantic AI</strong> + MCP support<br />
+      • Keeps API keys outside the sandbox with tool approvals &amp; audit traces<br />
+      • Achieves <strong>88.1%</strong> full success on OSWorld 1.0 &amp; <strong>76.4%</strong> on WebArena-Verified<br /><br />
+      <a href="./tools/ai-agents/noca.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Browse by Category
 
-- 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md)
+- 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md) · [NVIDIA NOCA](./tools/ai-agents/noca.md)
 - 🛡️ **[AI Safety & Red-Teaming](./tools/ai-safety/)** — [JailbreakSkill](./tools/ai-safety/jailbreakskill.md)
 - 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md) · [Watchexec](./tools/design-dev/watchexec.md)
 - 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md)
