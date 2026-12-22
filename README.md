@@ -1,75 +1,177 @@
-# Open Source Radar
+<div align="center">
 
-A curated, living library of interesting open-source tools, frameworks, and research projects — explained clearly for developers, builders, and curious minds.
+<img src="assets/banner.svg" alt="Open Source Radar — Curated Open Source Library" width="100%" />
 
-Each entry includes a plain-English breakdown of **what the tool does**, **the problem it solves**, **how it works under the hood**, **key features**, and **strengths & limitations**.
+<br />
+<br />
+
+[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-5-38bdf8?style=for-the-badge)](README.md#catalog-overview)
+[![Categories](https://img.shields.io/badge/Categories-5-818cf8?style=for-the-badge)](README.md#browse-by-category)
+[![License: MIT](https://img.shields.io/badge/License-MIT-34d399?style=for-the-badge)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-fbbf24?style=for-the-badge)](CONTRIBUTING.md)
+
+<p align="center">
+  <strong>Stop drowning in GitHub noise.</strong><br />
+  Every project in this library is broken down into plain English: <em>what it does, why it matters, how it works under the hood, and real trade-offs.</em>
+</p>
+
+<p align="center">
+  <a href="#catalog-overview">Catalog</a> •
+  <a href="#visual-showcase">Visual Showcase</a> •
+  <a href="#browse-by-category">Categories</a> •
+  <a href="#repository-structure">Structure</a> •
+  <a href="CONTRIBUTING.md">Contribute</a>
+</p>
+
+</div>
 
 ---
 
-## Table of Contents
+## Why Open Source Radar?
 
-- [Catalog Overview](#catalog-overview)
-- [Categories](#categories)
-  - [AI Agents & Desktop Automation](#ai-agents--desktop-automation)
-  - [AI Safety & Red-Teaming](#ai-safety--red-teaming)
-  - [Finance, Trading & Systems](#finance-trading--systems)
-  - [Performance & Core Libraries](#performance--core-libraries)
-  - [Search & Data Infrastructure](#search--data-infrastructure)
-- [How Entries Are Structured](#how-entries-are-structured)
-- [License](#license)
+Hundreds of interesting repositories trend every week, but READMEs often bury the core idea under setup boilerplate or marketing buzzwords. **Open Source Radar** is a living, community-friendly index designed to help you evaluate standout open-source tools in **under two minutes**.
 
 ---
 
 ## Catalog Overview
 
-| Tool | Category | Primary Stack | License | Guide |
-| :--- | :--- | :--- | :--- | :--- |
-| **[Freefall](https://github.com/walidboulanouar/freefall)** | AI Agents & Desktop Automation | Swift / SwiftUI, Python | MIT | [Read guide](./tools/freefall.md) |
-| **[JailbreakSkill](https://github.com/BattleWen/JailbreakSkill)** | AI Safety & Red-Teaming | Python 3.11+ | Research / Open Source | [Read guide](./tools/jailbreakskill.md) |
-| **[Meilisearch](https://github.com/meilisearch/meilisearch)** | Search & Data Infrastructure | Rust (LMDB / `heed`) | MIT (core) | [Read guide](./tools/meilisearch.md) |
-| **[OpenTick](https://github.com/RitOnchain/opentick)** | Finance, Trading & Systems | Anthropic Rattle, HTML/Canvas | MIT | [Read guide](./tools/opentick.md) |
-| **[simdjson](https://github.com/simdjson/simdjson)** | Performance & Core Libraries | C++ (SIMD, single-header) | Apache-2.0 / MIT | [Read guide](./tools/simdjson.md) |
+| Tool | Category | Stack | Stars | License | Guide |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Freefall](https://github.com/walidboulanouar/freefall)** | AI Agents & Desktop | Swift / SwiftUI, Python | ![Stars](https://img.shields.io/github/stars/walidboulanouar/freefall?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/ai-agents/freefall.md) |
+| **[JailbreakSkill](https://github.com/BattleWen/JailbreakSkill)** | AI Safety & Red-Teaming | Python 3.11+ | ![Stars](https://img.shields.io/github/stars/BattleWen/JailbreakSkill?style=flat-square&color=38bdf8) | Research | [Read guide →](./tools/ai-safety/jailbreakskill.md) |
+| **[Meilisearch](https://github.com/meilisearch/meilisearch)** | Search & Data Infra | Rust (`milli`, LMDB) | ![Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=flat-square&color=38bdf8) | MIT (core) | [Read guide →](./tools/search-data/meilisearch.md) |
+| **[OpenTick](https://github.com/RitOnchain/opentick)** | Finance & Systems | Anthropic Rattle, Canvas | ![Stars](https://img.shields.io/github/stars/RitOnchain/opentick?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/finance-systems/opentick.md) |
+| **[simdjson](https://github.com/simdjson/simdjson)** | Performance & Core | C++ (SIMD, single-header) | ![Stars](https://img.shields.io/github/stars/simdjson/simdjson?style=flat-square&color=38bdf8) | Apache-2.0 / MIT | [Read guide →](./tools/performance-core/simdjson.md) |
 
 ---
 
-## Categories
+## Visual Showcase
 
-### AI Agents & Desktop Automation
+> A quick look inside each project before diving into the full engineering breakdown.
 
-- **[Freefall](https://github.com/walidboulanouar/freefall)** — Model-agnostic, voice- and screen-driven desktop agent (built primarily for macOS with early Windows/Linux builds) that combines native OS accessibility trees, ScreenCaptureKit streaming, and local or cloud LLMs. → [Detailed guide](./tools/freefall.md)
-
-### AI Safety & Red-Teaming
-
-- **[JailbreakSkill](https://github.com/BattleWen/JailbreakSkill)** — Research framework accompanying *"JailbreakSkill: Scaling Automated Red-Teaming with Reusable and Ever-Evolving Skills"*. Packages LLM robustness tests as modular, evolving `SKILL.md` capabilities using a closed-loop workflow. → [Detailed guide](./tools/jailbreakskill.md)
-
-### Finance, Trading & Systems
-
-- **[OpenTick](https://github.com/RitOnchain/opentick)** — Lightweight, self-hosted, open-source TradingView alternative written in Anthropic's Rattle: 130 KB UI, ~8 MB RAM footprint, zero dependencies, paper trading, bar replay, and formally verified domain types. → [Detailed guide](./tools/opentick.md)
-
-### Performance & Core Libraries
-
-- **[simdjson](https://github.com/simdjson/simdjson)** — Peer-reviewed C++ JSON parser and serializer leveraging SIMD microparallelism and an On-Demand API to process gigabytes of JSON per second; powers Node.js, ClickHouse, Meta Velox, Milvus, and Apache Arrow. → [Detailed guide](./tools/simdjson.md)
-
-### Search & Data Infrastructure
-
-- **[Meilisearch](https://github.com/meilisearch/meilisearch)** — Lightning-fast search engine API written in Rust delivering typo-tolerant keyword search and AI-powered hybrid (keyword + semantic vector) search in a single lightweight binary. → [Detailed guide](./tools/meilisearch.md)
+### 1. Freefall — *Voice + Screen Desktop Agent*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-hook-talk-small.gif" alt="Freefall demo animation" width="100%" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>Talk, it clicks.</strong> A model-agnostic, open-source alternative to OpenAI Skydive built primarily for macOS (with Windows/Linux preview builds).<br /><br />
+      • Works with <strong>Ollama, LM Studio, Claude, Gemini, or OpenAI</strong><br />
+      • Uses native <strong>ScreenCaptureKit</strong> + <strong>macOS Accessibility APIs</strong><br />
+      • Built-in password masking, Dry-run mode, and double-<code>Esc</code> kill switch<br /><br />
+      <a href="./tools/ai-agents/freefall.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## How Entries Are Structured
-
-Every tool in [`tools/`](./tools) follows a consistent template so you can evaluate a project in under two minutes:
-1. **TL;DR** — One-sentence summary
-2. **The Problem It Solves** — Why this project exists
-3. **Architecture & How It Works** — Core components and technical design
-4. **Key Features** — What stands out
-5. **Strengths & Limitations** — When to use it (and when not to)
-6. **Getting Started / Repository Layout** — Quick overview for exploring the repo
-
-Contributions and suggestions are welcome — see [CONTRIBUTING.md](./CONTRIBUTING.md).
+### 2. OpenTick — *TradingView Alternative in Anthropic's Rattle*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/RitOnchain/opentick/main/docs/screenshot.png" alt="OpenTick terminal screenshot" width="100%" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>130 KB UI · ~8 MB RAM · 0 dependencies.</strong> A self-hosted charting & paper-trading terminal compiled into a single static binary.<br /><br />
+      • Written in <strong>Anthropic's Rattle</strong> with <strong>AnTT</strong> formal proofs<br />
+      • 8 timeframes, 8 indicators, 11 drawing tools, bar replay & DOM<br />
+      • Browser-only live demo using Binance public streams (no server needed)<br /><br />
+      <a href="./tools/finance-systems/opentick.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## License
+### 3. Meilisearch — *Sub-50ms Hybrid Search Engine in Rust*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meilisearch/meilisearch/main/assets/demo-dark.gif" />
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meilisearch/meilisearch/main/assets/demo-light.gif" />
+        <img src="https://raw.githubusercontent.com/meilisearch/meilisearch/main/assets/demo-light.gif" alt="Meilisearch search-as-you-type demo" width="100%" />
+      </picture>
+    </td>
+    <td width="54%" valign="top">
+      <strong>Instant keyword + AI semantic search in one binary.</strong> Built in Rust on top of LMDB for effortless developer experience.<br /><br />
+      • Out-of-the-box typo tolerance, faceting, geo-search & tenant tokens<br />
+      • Tunable <strong>hybrid search</strong> combining exact matching & vector embeddings<br />
+      • Modular Rust core: <code>milli</code> engine, <code>Charabia</code> tokenizer, <code>heed</code> storage<br /><br />
+      <a href="./tools/search-data/meilisearch.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
 
-This curated documentation repository is licensed under the [MIT License](./LICENSE). Individual open-source projects linked here retain their own respective licenses.
+---
+
+### 4. simdjson — *Gigabytes of JSON per Second*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/simdjson/simdjson/master/doc/perf_parsing_twitter.png" alt="simdjson parsing benchmark chart" width="100%" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>4× faster than RapidJSON, 25× faster than nlohmann::json.</strong> Powers Node.js, ClickHouse, Meta Velox, Milvus, and Apache Arrow.<br /><br />
+      • Branch-minimized <strong>SIMD microparallelism</strong> & automatic CPU dispatch<br />
+      • Lazy <strong>On-Demand API</strong> + full UTF-8 validation (< 1 instruction/byte)<br />
+      • Drop-in integration via two files (<code>simdjson.h</code> + <code>simdjson.cpp</code>)<br /><br />
+      <a href="./tools/performance-core/simdjson.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 5. JailbreakSkill — *Evolving Agent Skills for LLM Red-Teaming*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/BattleWen/JailbreakSkill/main/assets/motivation0817.png" alt="JailbreakSkill framework overview diagram" width="100%" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>Scaling automated AI safety evaluation.</strong> Turns static red-teaming prompts into reusable, self-evolving <code>SKILL.md</code> modules.<br /><br />
+      • Two-stage closed loop with <strong>UCB</strong> skill selection & failure diagnosis<br />
+      • Evaluated across <strong>AdvBench</strong>, <strong>HarmBench</strong>, and <strong>JailbreakBench</strong><br />
+      • Dual-use AI safety research framework (Shanghai AI Lab & SJTU)<br /><br />
+      <a href="./tools/ai-safety/jailbreakskill.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Browse by Category
+
+- 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md)
+- 🛡️ **[AI Safety & Red-Teaming](./tools/ai-safety/)** — [JailbreakSkill](./tools/ai-safety/jailbreakskill.md)
+- 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md)
+- ⚡ **[Performance & Core Libraries](./tools/performance-core/)** — [simdjson](./tools/performance-core/simdjson.md)
+- 🔍 **[Search & Data Infrastructure](./tools/search-data/)** — [Meilisearch](./tools/search-data/meilisearch.md)
+
+---
+
+## Repository Structure
+
+```text
+open-source-radar/
+├── assets/
+│   └── banner.svg                # Custom SVG hero banner
+├── tools/
+│   ├── ai-agents/                # Voice, desktop, and autonomous agents
+│   ├── ai-safety/                # Red-teaming and LLM robustness frameworks
+│   ├── finance-systems/          # Trading, charting, and verified systems
+│   ├── performance-core/         # High-throughput parsers and core libraries
+│   └── search-data/              # Search engines and data infrastructure
+├── CONTRIBUTING.md
+├── LICENSE
+└── README.md
+```
+
+---
+
+<div align="center">
+  <sub>Curated documentation licensed under <a href="./LICENSE">MIT</a> • Upstream projects retain their respective licenses • <a href="CONTRIBUTING.md">Contribute a tool</a></sub>
+</div>
