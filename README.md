@@ -5,8 +5,8 @@
 <br />
 <br />
 
-[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-5-38bdf8?style=for-the-badge)](README.md#catalog-overview)
-[![Categories](https://img.shields.io/badge/Categories-5-818cf8?style=for-the-badge)](README.md#browse-by-category)
+[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-6-38bdf8?style=for-the-badge)](README.md#catalog-overview)
+[![Categories](https://img.shields.io/badge/Categories-6-818cf8?style=for-the-badge)](README.md#browse-by-category)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-fbbf24?style=for-the-badge)](CONTRIBUTING.md)
 
@@ -37,6 +37,7 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 
 | Tool | Category | Stack | Stars | License | Guide |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Antidraw](https://github.com/AntidrawHQ/antidraw)** | Design & Dev Tools | TypeScript, Electron, React | ![Stars](https://img.shields.io/github/stars/AntidrawHQ/antidraw?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/design-dev/antidraw.md) |
 | **[Freefall](https://github.com/walidboulanouar/freefall)** | AI Agents & Desktop | Swift / SwiftUI, Python | ![Stars](https://img.shields.io/github/stars/walidboulanouar/freefall?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/ai-agents/freefall.md) |
 | **[JailbreakSkill](https://github.com/BattleWen/JailbreakSkill)** | AI Safety & Red-Teaming | Python 3.11+ | ![Stars](https://img.shields.io/github/stars/BattleWen/JailbreakSkill?style=flat-square&color=38bdf8) | Research | [Read guide →](./tools/ai-safety/jailbreakskill.md) |
 | **[Meilisearch](https://github.com/meilisearch/meilisearch)** | Search & Data Infra | Rust (`milli`, LMDB) | ![Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=flat-square&color=38bdf8) | MIT (core) | [Read guide →](./tools/search-data/meilisearch.md) |
@@ -143,10 +144,29 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 
 ---
 
+### 6. Antidraw — *Code-Powered Design Canvas for Coding Agents*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/AntidrawHQ/antidraw/main/.github/assets/readme-banner.png" alt="Antidraw design canvas banner" width="100%" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>Figma-like canvas where every frame is real React code.</strong> Runs <strong>Claude Code</strong> locally on macOS so teams prototype directly with production libraries.<br /><br />
+      • Drop in any npm UI library (<strong>shadcn/ui, Radix, MUI, Polaris, Primer</strong>)<br />
+      • True responsive reflow, real data logic, Motion physics &amp; Remotion video<br />
+      • Electron desktop shell + optional Cloudflare Worker share pipeline<br /><br />
+      <a href="./tools/design-dev/antidraw.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Browse by Category
 
 - 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md)
 - 🛡️ **[AI Safety & Red-Teaming](./tools/ai-safety/)** — [JailbreakSkill](./tools/ai-safety/jailbreakskill.md)
+- 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md)
 - 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md)
 - ⚡ **[Performance & Core Libraries](./tools/performance-core/)** — [simdjson](./tools/performance-core/simdjson.md)
 - 🔍 **[Search & Data Infrastructure](./tools/search-data/)** — [Meilisearch](./tools/search-data/meilisearch.md)
@@ -162,6 +182,7 @@ open-source-radar/
 ├── tools/
 │   ├── ai-agents/                # Voice, desktop, and autonomous agents
 │   ├── ai-safety/                # Red-teaming and LLM robustness frameworks
+│   ├── design-dev/               # Product design, prototyping, and dev tooling
 │   ├── finance-systems/          # Trading, charting, and verified systems
 │   ├── performance-core/         # High-throughput parsers and core libraries
 │   └── search-data/              # Search engines and data infrastructure
