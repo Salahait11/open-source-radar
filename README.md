@@ -12,6 +12,7 @@ Each entry includes a plain-English breakdown of **what the tool does**, **the p
 - [Categories](#categories)
   - [AI Agents & Desktop Automation](#ai-agents--desktop-automation)
   - [AI Safety & Red-Teaming](#ai-safety--red-teaming)
+  - [Finance, Trading & Systems](#finance-trading--systems)
   - [Search & Data Infrastructure](#search--data-infrastructure)
 - [How Entries Are Structured](#how-entries-are-structured)
 - [License](#license)
@@ -25,6 +26,7 @@ Each entry includes a plain-English breakdown of **what the tool does**, **the p
 | **[Freefall](https://github.com/walidboulanouar/freefall)** | AI Agents & Desktop Automation | Swift / SwiftUI, Python | MIT | [Read guide](./tools/freefall.md) |
 | **[JailbreakSkill](https://github.com/BattleWen/JailbreakSkill)** | AI Safety & Red-Teaming | Python 3.11+ | Research / Open Source | [Read guide](./tools/jailbreakskill.md) |
 | **[Meilisearch](https://github.com/meilisearch/meilisearch)** | Search & Data Infrastructure | Rust (LMDB / `heed`) | MIT (core) | [Read guide](./tools/meilisearch.md) |
+| **[OpenTick](https://github.com/RitOnchain/opentick)** | Finance, Trading & Systems | Anthropic Rattle, HTML/Canvas | MIT | [Read guide](./tools/opentick.md) |
 
 ---
 
@@ -37,6 +39,10 @@ Each entry includes a plain-English breakdown of **what the tool does**, **the p
 ### AI Safety & Red-Teaming
 
 - **[JailbreakSkill](https://github.com/BattleWen/JailbreakSkill)** — Research framework accompanying *"JailbreakSkill: Scaling Automated Red-Teaming with Reusable and Ever-Evolving Skills"*. Packages LLM robustness tests as modular, evolving `SKILL.md` capabilities using a closed-loop workflow. → [Detailed guide](./tools/jailbreakskill.md)
+
+### Finance, Trading & Systems
+
+- **[OpenTick](https://github.com/RitOnchain/opentick)** — Lightweight, self-hosted, open-source TradingView alternative written in Anthropic's Rattle: 130 KB UI, ~8 MB RAM footprint, zero dependencies, paper trading, bar replay, and formally verified domain types. → [Detailed guide](./tools/opentick.md)
 
 ### Search & Data Infrastructure
 
