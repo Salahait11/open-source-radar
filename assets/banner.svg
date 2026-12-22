@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Open Source Radar banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" opacity="0.65"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+
+  <!-- Radar Rings -->
+  <g transform="translate(940, 160)" fill="none">
+    <circle r="135" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1.2"/>
+    <circle r="98" stroke="#38bdf8" stroke-opacity="0.24" stroke-width="1.2"/>
+    <circle r="62" stroke="#818cf8" stroke-opacity="0.34" stroke-width="1.4"/>
+    <circle r="26" stroke="#34d399" stroke-opacity="0.5" stroke-width="1.5"/>
+    <line x1="-145" y1="0" x2="145" y2="0" stroke="#334155" stroke-width="1"/>
+    <line x1="0" y1="-145" x2="0" y2="145" stroke="#334155" stroke-width="1"/>
+    <path d="M 0 0 L 96 -95 A 135 135 0 0 1 135 0 Z" fill="url(#sweep)"/>
+    <circle cx="0" cy="0" r="5" fill="#38bdf8"/>
+    <!-- Detected open-source blips -->
+    <circle cx="62" cy="-58" r="5.5" fill="#34d399"/>
+    <circle cx="62" cy="-58" r="11" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="-46" cy="38" r="4.5" fill="#38bdf8"/>
+    <circle cx="-46" cy="38" r="9.5" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.2"/>
+    <circle cx="34" cy="76" r="4.5" fill="#a78bfa"/>
+    <circle cx="-84" cy="-42" r="4" fill="#fbbf24"/>
+  </g>
+
+  <!-- Left Content -->
+  <g transform="translate(68, 78)">
+    <rect x="0" y="0" width="212" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="18" cy="14" r="4" fill="#34d399"/>
+    <text x="32" y="18.5" fill="#bae6fd" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.08em">CURATED OSS LIBRARY</text>
+
+    <text x="0" y="84" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.02em">Open Source Radar</text>
+    <rect x="2" y="98" width="160" height="4" rx="2" fill="url(#accent)"/>
+
+    <text x="0" y="136" fill="#cbd5e1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">High-signal open-source tools, architectures &amp; breakthroughs —</text>
+    <text x="0" y="164" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">explained clearly for builders and curious minds.</text>
+  </g>
+</svg>
