@@ -13,6 +13,7 @@ Each entry includes a plain-English breakdown of **what the tool does**, **the p
   - [AI Agents & Desktop Automation](#ai-agents--desktop-automation)
   - [AI Safety & Red-Teaming](#ai-safety--red-teaming)
   - [Finance, Trading & Systems](#finance-trading--systems)
+  - [Performance & Core Libraries](#performance--core-libraries)
   - [Search & Data Infrastructure](#search--data-infrastructure)
 - [How Entries Are Structured](#how-entries-are-structured)
 - [License](#license)
@@ -27,6 +28,7 @@ Each entry includes a plain-English breakdown of **what the tool does**, **the p
 | **[JailbreakSkill](https://github.com/BattleWen/JailbreakSkill)** | AI Safety & Red-Teaming | Python 3.11+ | Research / Open Source | [Read guide](./tools/jailbreakskill.md) |
 | **[Meilisearch](https://github.com/meilisearch/meilisearch)** | Search & Data Infrastructure | Rust (LMDB / `heed`) | MIT (core) | [Read guide](./tools/meilisearch.md) |
 | **[OpenTick](https://github.com/RitOnchain/opentick)** | Finance, Trading & Systems | Anthropic Rattle, HTML/Canvas | MIT | [Read guide](./tools/opentick.md) |
+| **[simdjson](https://github.com/simdjson/simdjson)** | Performance & Core Libraries | C++ (SIMD, single-header) | Apache-2.0 / MIT | [Read guide](./tools/simdjson.md) |
 
 ---
 
@@ -43,6 +45,10 @@ Each entry includes a plain-English breakdown of **what the tool does**, **the p
 ### Finance, Trading & Systems
 
 - **[OpenTick](https://github.com/RitOnchain/opentick)** — Lightweight, self-hosted, open-source TradingView alternative written in Anthropic's Rattle: 130 KB UI, ~8 MB RAM footprint, zero dependencies, paper trading, bar replay, and formally verified domain types. → [Detailed guide](./tools/opentick.md)
+
+### Performance & Core Libraries
+
+- **[simdjson](https://github.com/simdjson/simdjson)** — Peer-reviewed C++ JSON parser and serializer leveraging SIMD microparallelism and an On-Demand API to process gigabytes of JSON per second; powers Node.js, ClickHouse, Meta Velox, Milvus, and Apache Arrow. → [Detailed guide](./tools/simdjson.md)
 
 ### Search & Data Infrastructure
 
