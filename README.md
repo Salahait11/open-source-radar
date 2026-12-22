@@ -5,7 +5,7 @@
 <br />
 <br />
 
-[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-8-38bdf8?style=for-the-badge)](README.md#catalog-overview)
+[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-9-38bdf8?style=for-the-badge)](README.md#catalog-overview)
 [![Categories](https://img.shields.io/badge/Categories-6-818cf8?style=for-the-badge)](README.md#browse-by-category)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-fbbf24?style=for-the-badge)](CONTRIBUTING.md)
@@ -43,6 +43,7 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 | **[Meilisearch](https://github.com/meilisearch/meilisearch)** | Search & Data Infra | Rust (`milli`, LMDB) | ![Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=flat-square&color=38bdf8) | MIT (core) | [Read guide →](./tools/search-data/meilisearch.md) |
 | **[NVIDIA NOCA](https://github.com/NVIDIA/NOCA)** | AI Agents & Desktop | Go CLI, Python (OpenShell) | ![Stars](https://img.shields.io/github/stars/NVIDIA/NOCA?style=flat-square&color=38bdf8) | Apache-2.0 | [Read guide →](./tools/ai-agents/noca.md) |
 | **[OpenTick](https://github.com/RitOnchain/opentick)** | Finance & Systems | Anthropic Rattle, Canvas | ![Stars](https://img.shields.io/github/stars/RitOnchain/opentick?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/finance-systems/opentick.md) |
+| **[Rustyard](https://github.com/rustyardorg/rustyard)** | Design & Dev Tools | Rust (native GPU + MCP) | ![Stars](https://img.shields.io/github/stars/rustyardorg/rustyard?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/design-dev/rustyard.md) |
 | **[simdjson](https://github.com/simdjson/simdjson)** | Performance & Core | C++ (SIMD, single-header) | ![Stars](https://img.shields.io/github/stars/simdjson/simdjson?style=flat-square&color=38bdf8) | Apache-2.0 / MIT | [Read guide →](./tools/performance-core/simdjson.md) |
 | **[Watchexec](https://github.com/watchexec/watchexec)** | Design & Dev Tools | Rust (CLI + crates) | ![Stars](https://img.shields.io/github/stars/watchexec/watchexec?style=flat-square&color=38bdf8) | Apache-2.0 | [Read guide →](./tools/design-dev/watchexec.md) |
 
@@ -200,11 +201,32 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 
 ---
 
+### 9. Rustyard — *Open App Store & Package Manager for Rust Apps*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rustyardorg/rustyard/main/docs/assets/app-light.png" />
+        <img src="https://raw.githubusercontent.com/rustyardorg/rustyard/main/docs/assets/app-dark.png" alt="Rustyard native app screenshot" width="100%" />
+      </picture>
+    </td>
+    <td width="54%" valign="top">
+      <strong>Find, compare, and install Rust alternatives to tools you already use.</strong> Native GPU UI + static CLI with zero Electron and zero telemetry.<br /><br />
+      • Search by existing tool (<code>vscode</code>, <code>grep</code>, <code>pip</code>) &amp; reversible <code>oxidize</code> / <code>replace</code><br />
+      • Checksum-verified cross-platform installs (Windows, macOS, Linux, Nix)<br />
+      • Open JSON registry, keyless REST API &amp; local/remote <strong>MCP server</strong> for AI agents<br /><br />
+      <a href="./tools/design-dev/rustyard.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Browse by Category
 
 - 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md) · [NVIDIA NOCA](./tools/ai-agents/noca.md)
 - 🛡️ **[AI Safety & Red-Teaming](./tools/ai-safety/)** — [JailbreakSkill](./tools/ai-safety/jailbreakskill.md)
-- 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md) · [Watchexec](./tools/design-dev/watchexec.md)
+- 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md) · [Rustyard](./tools/design-dev/rustyard.md) · [Watchexec](./tools/design-dev/watchexec.md)
 - 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md)
 - ⚡ **[Performance & Core Libraries](./tools/performance-core/)** — [simdjson](./tools/performance-core/simdjson.md)
 - 🔍 **[Search & Data Infrastructure](./tools/search-data/)** — [Meilisearch](./tools/search-data/meilisearch.md)
