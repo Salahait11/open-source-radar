@@ -5,7 +5,7 @@
 <br />
 <br />
 
-[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-6-38bdf8?style=for-the-badge)](README.md#catalog-overview)
+[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-7-38bdf8?style=for-the-badge)](README.md#catalog-overview)
 [![Categories](https://img.shields.io/badge/Categories-6-818cf8?style=for-the-badge)](README.md#browse-by-category)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-fbbf24?style=for-the-badge)](CONTRIBUTING.md)
@@ -43,6 +43,7 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 | **[Meilisearch](https://github.com/meilisearch/meilisearch)** | Search & Data Infra | Rust (`milli`, LMDB) | ![Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=flat-square&color=38bdf8) | MIT (core) | [Read guide →](./tools/search-data/meilisearch.md) |
 | **[OpenTick](https://github.com/RitOnchain/opentick)** | Finance & Systems | Anthropic Rattle, Canvas | ![Stars](https://img.shields.io/github/stars/RitOnchain/opentick?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/finance-systems/opentick.md) |
 | **[simdjson](https://github.com/simdjson/simdjson)** | Performance & Core | C++ (SIMD, single-header) | ![Stars](https://img.shields.io/github/stars/simdjson/simdjson?style=flat-square&color=38bdf8) | Apache-2.0 / MIT | [Read guide →](./tools/performance-core/simdjson.md) |
+| **[Watchexec](https://github.com/watchexec/watchexec)** | Design & Dev Tools | Rust (CLI + crates) | ![Stars](https://img.shields.io/github/stars/watchexec/watchexec?style=flat-square&color=38bdf8) | Apache-2.0 | [Read guide →](./tools/design-dev/watchexec.md) |
 
 ---
 
@@ -162,11 +163,29 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 
 ---
 
+### 7. Watchexec — *Run Commands Automatically on File Changes*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/watchexec/watchexec/main/doc/logo.svg" alt="Watchexec logo" height="140" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>Simple, cross-platform file watcher in Rust.</strong> Watches paths and automatically runs tests, linters, builds, or server restarts.<br /><br />
+      • Respects <code>.gitignore</code> &amp; coalesces editor swap-file bursts<br />
+      • Supervises child process groups cleanly across Linux, macOS &amp; Windows<br />
+      • Standalone CLI + modular crates powering <code>devenv</code> &amp; <code>cargo-lambda</code><br /><br />
+      <a href="./tools/design-dev/watchexec.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Browse by Category
 
 - 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md)
 - 🛡️ **[AI Safety & Red-Teaming](./tools/ai-safety/)** — [JailbreakSkill](./tools/ai-safety/jailbreakskill.md)
-- 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md)
+- 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md) · [Watchexec](./tools/design-dev/watchexec.md)
 - 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md)
 - ⚡ **[Performance & Core Libraries](./tools/performance-core/)** — [simdjson](./tools/performance-core/simdjson.md)
 - 🔍 **[Search & Data Infrastructure](./tools/search-data/)** — [Meilisearch](./tools/search-data/meilisearch.md)
