@@ -5,7 +5,7 @@
 <br />
 <br />
 
-[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-10-38bdf8?style=for-the-badge)](README.md#catalog-overview)
+[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-11-38bdf8?style=for-the-badge)](README.md#catalog-overview)
 [![Categories](https://img.shields.io/badge/Categories-7-818cf8?style=for-the-badge)](README.md#browse-by-category)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-fbbf24?style=for-the-badge)](CONTRIBUTING.md)
@@ -45,6 +45,7 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 | **[OpenTick](https://github.com/RitOnchain/opentick)** | Finance & Systems | Anthropic Rattle, Canvas | ![Stars](https://img.shields.io/github/stars/RitOnchain/opentick?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/finance-systems/opentick.md) |
 | **[Rustyard](https://github.com/rustyardorg/rustyard)** | Design & Dev Tools | Rust (native GPU + MCP) | ![Stars](https://img.shields.io/github/stars/rustyardorg/rustyard?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/design-dev/rustyard.md) |
 | **[simdjson](https://github.com/simdjson/simdjson)** | Performance & Core | C++ (SIMD, single-header) | ![Stars](https://img.shields.io/github/stars/simdjson/simdjson?style=flat-square&color=38bdf8) | Apache-2.0 / MIT | [Read guide →](./tools/performance-core/simdjson.md) |
+| **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** | Finance & Systems | Python, FastAPI, React 19 | ![Stars](https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/finance-systems/vibe-trading.md) |
 | **[Watchexec](https://github.com/watchexec/watchexec)** | Design & Dev Tools | Rust (CLI + crates) | ![Stars](https://img.shields.io/github/stars/watchexec/watchexec?style=flat-square&color=38bdf8) | Apache-2.0 | [Read guide →](./tools/design-dev/watchexec.md) |
 | **[Win-Lite](https://github.com/Watchdogitsme/Win-lite)** | Desktop & OS Utilities | Rust (Win32, Direct2D) | ![Stars](https://img.shields.io/github/stars/Watchdogitsme/Win-lite?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/desktop-os/win-lite.md) |
 
@@ -241,13 +242,31 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 
 ---
 
+### 11. Vibe-Trading — *Agent-Native Quant Research & Trading Workspace*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/feature-quant-lab-card.svg" alt="Vibe-Trading Quant Lab feature card" width="100%" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>One command to turn finance prompts into sourced research, backtests, and portfolios.</strong> Built with Python, FastAPI, React 19, and an MCP server.<br /><br />
+      • <strong>25 market-data sources</strong>, SEC filings, DCF valuations &amp; <strong>478 Alpha Zoo factors</strong><br />
+      • Options Lab (QuantLib), Risk X-Ray, Paper Trading &amp; Shadow Account journal replay<br />
+      • 20 broker connectors with mandate limits &amp; OS-sandboxed backtests<br /><br />
+      <a href="./tools/finance-systems/vibe-trading.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Browse by Category
 
 - 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md) · [NVIDIA NOCA](./tools/ai-agents/noca.md)
 - 🛡️ **[AI Safety & Red-Teaming](./tools/ai-safety/)** — [JailbreakSkill](./tools/ai-safety/jailbreakskill.md)
 - 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md) · [Rustyard](./tools/design-dev/rustyard.md) · [Watchexec](./tools/design-dev/watchexec.md)
 - 🖥️ **[Desktop & OS Utilities](./tools/desktop-os/)** — [Win-Lite](./tools/desktop-os/win-lite.md)
-- 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md)
+- 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md) · [Vibe-Trading](./tools/finance-systems/vibe-trading.md)
 - ⚡ **[Performance & Core Libraries](./tools/performance-core/)** — [simdjson](./tools/performance-core/simdjson.md)
 - 🔍 **[Search & Data Infrastructure](./tools/search-data/)** — [Meilisearch](./tools/search-data/meilisearch.md)
 
