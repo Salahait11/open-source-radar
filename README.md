@@ -5,7 +5,7 @@
 <br />
 <br />
 
-[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-11-38bdf8?style=for-the-badge)](README.md#catalog-overview)
+[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-12-38bdf8?style=for-the-badge)](README.md#catalog-overview)
 [![Categories](https://img.shields.io/badge/Categories-7-818cf8?style=for-the-badge)](README.md#browse-by-category)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-fbbf24?style=for-the-badge)](CONTRIBUTING.md)
@@ -48,6 +48,7 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 | **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** | Finance & Systems | Python, FastAPI, React 19 | ![Stars](https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/finance-systems/vibe-trading.md) |
 | **[Watchexec](https://github.com/watchexec/watchexec)** | Design & Dev Tools | Rust (CLI + crates) | ![Stars](https://img.shields.io/github/stars/watchexec/watchexec?style=flat-square&color=38bdf8) | Apache-2.0 | [Read guide →](./tools/design-dev/watchexec.md) |
 | **[Win-Lite](https://github.com/Watchdogitsme/Win-lite)** | Desktop & OS Utilities | Rust (Win32, Direct2D) | ![Stars](https://img.shields.io/github/stars/Watchdogitsme/Win-lite?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/desktop-os/win-lite.md) |
+| **[WinRust](https://github.com/HuhDept/WinRust)** | Desktop & OS Utilities | Rust (Win32, MFT search) | ![Stars](https://img.shields.io/github/stars/HuhDept/WinRust?style=flat-square&color=38bdf8) | MIT / Apache-2.0 | [Read guide →](./tools/desktop-os/winrust.md) |
 
 ---
 
@@ -260,12 +261,30 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 
 ---
 
+### 12. WinRust — *Windows Shell, Explorer & NTFS Search Rebuilt in Rust*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/taskbar.webp" alt="WinRust taskbar and desktop screenshot" width="100%" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>Your Windows 10/11 x64 shell, minus the bloat — in one installer.</strong> Native Win32 Rust replacements with zero .NET or Electron.<br /><br />
+      • <strong>45 ms</strong> NTFS MFT search, <strong>60 ms</strong> Explorer windows &amp; <strong>46 MB</strong> shell memory<br />
+      • Includes Taskbar, Explorer, Task Manager, Settings, Disk Cleaner &amp; 15-min Try Mode<br />
+      • 9 themes (including GPU Liquid Glass Oxid), 13 languages &amp; sandboxed Mod Store<br /><br />
+      <a href="./tools/desktop-os/winrust.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Browse by Category
 
 - 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md) · [NVIDIA NOCA](./tools/ai-agents/noca.md)
 - 🛡️ **[AI Safety & Red-Teaming](./tools/ai-safety/)** — [JailbreakSkill](./tools/ai-safety/jailbreakskill.md)
 - 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md) · [Rustyard](./tools/design-dev/rustyard.md) · [Watchexec](./tools/design-dev/watchexec.md)
-- 🖥️ **[Desktop & OS Utilities](./tools/desktop-os/)** — [Win-Lite](./tools/desktop-os/win-lite.md)
+- 🖥️ **[Desktop & OS Utilities](./tools/desktop-os/)** — [Win-Lite](./tools/desktop-os/win-lite.md) · [WinRust](./tools/desktop-os/winrust.md)
 - 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md) · [Vibe-Trading](./tools/finance-systems/vibe-trading.md)
 - ⚡ **[Performance & Core Libraries](./tools/performance-core/)** — [simdjson](./tools/performance-core/simdjson.md)
 - 🔍 **[Search & Data Infrastructure](./tools/search-data/)** — [Meilisearch](./tools/search-data/meilisearch.md)
