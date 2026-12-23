@@ -5,8 +5,8 @@
 <br />
 <br />
 
-[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-9-38bdf8?style=for-the-badge)](README.md#catalog-overview)
-[![Categories](https://img.shields.io/badge/Categories-6-818cf8?style=for-the-badge)](README.md#browse-by-category)
+[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-10-38bdf8?style=for-the-badge)](README.md#catalog-overview)
+[![Categories](https://img.shields.io/badge/Categories-7-818cf8?style=for-the-badge)](README.md#browse-by-category)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-fbbf24?style=for-the-badge)](CONTRIBUTING.md)
 
@@ -46,6 +46,7 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 | **[Rustyard](https://github.com/rustyardorg/rustyard)** | Design & Dev Tools | Rust (native GPU + MCP) | ![Stars](https://img.shields.io/github/stars/rustyardorg/rustyard?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/design-dev/rustyard.md) |
 | **[simdjson](https://github.com/simdjson/simdjson)** | Performance & Core | C++ (SIMD, single-header) | ![Stars](https://img.shields.io/github/stars/simdjson/simdjson?style=flat-square&color=38bdf8) | Apache-2.0 / MIT | [Read guide →](./tools/performance-core/simdjson.md) |
 | **[Watchexec](https://github.com/watchexec/watchexec)** | Design & Dev Tools | Rust (CLI + crates) | ![Stars](https://img.shields.io/github/stars/watchexec/watchexec?style=flat-square&color=38bdf8) | Apache-2.0 | [Read guide →](./tools/design-dev/watchexec.md) |
+| **[Win-Lite](https://github.com/Watchdogitsme/Win-lite)** | Desktop & OS Utilities | Rust (Win32, Direct2D) | ![Stars](https://img.shields.io/github/stars/Watchdogitsme/Win-lite?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/desktop-os/win-lite.md) |
 
 ---
 
@@ -222,11 +223,30 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 
 ---
 
+### 10. Win-Lite — *Native Rust Replacements for Windows 10/11 Shell*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/Watchdogitsme/Win-lite/main/docs/screenshots/desktop-hero.jpg" alt="Win-Lite desktop screenshot" width="100%" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>Fast, native Win32 + Direct2D replacements for Start Menu, Search, Explorer, and Taskbar.</strong> Built in Rust with zero Electron/WebView overhead.<br /><br />
+      • Tabbed <strong>Rust Explorer</strong> (dual-pane, WSL, archives) &amp; <code>Alt+Space</code> Spotlight<br />
+      • <strong>100% per-user (<code>HKCU</code>)</strong>: no admin rights, never touches system files, fully reversible<br />
+      • Synced theme studio (Liquid Glass, Mica, Catppuccin, Tokyo Night) across x64/x86/ARM64<br /><br />
+      <a href="./tools/desktop-os/win-lite.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Browse by Category
 
 - 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md) · [NVIDIA NOCA](./tools/ai-agents/noca.md)
 - 🛡️ **[AI Safety & Red-Teaming](./tools/ai-safety/)** — [JailbreakSkill](./tools/ai-safety/jailbreakskill.md)
 - 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md) · [Rustyard](./tools/design-dev/rustyard.md) · [Watchexec](./tools/design-dev/watchexec.md)
+- 🖥️ **[Desktop & OS Utilities](./tools/desktop-os/)** — [Win-Lite](./tools/desktop-os/win-lite.md)
 - 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md)
 - ⚡ **[Performance & Core Libraries](./tools/performance-core/)** — [simdjson](./tools/performance-core/simdjson.md)
 - 🔍 **[Search & Data Infrastructure](./tools/search-data/)** — [Meilisearch](./tools/search-data/meilisearch.md)
@@ -243,6 +263,7 @@ open-source-radar/
 │   ├── ai-agents/                # Voice, desktop, and autonomous agents
 │   ├── ai-safety/                # Red-teaming and LLM robustness frameworks
 │   ├── design-dev/               # Product design, prototyping, and dev tooling
+│   ├── desktop-os/               # Native desktop shells and OS utilities
 │   ├── finance-systems/          # Trading, charting, and verified systems
 │   ├── performance-core/         # High-throughput parsers and core libraries
 │   └── search-data/              # Search engines and data infrastructure
