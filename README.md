@@ -5,7 +5,7 @@
 <br />
 <br />
 
-[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-14-38bdf8?style=for-the-badge)](README.md#catalog-overview)
+[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-15-38bdf8?style=for-the-badge)](README.md#catalog-overview)
 [![Categories](https://img.shields.io/badge/Categories-7-818cf8?style=for-the-badge)](README.md#browse-by-category)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-fbbf24?style=for-the-badge)](CONTRIBUTING.md)
@@ -44,6 +44,7 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 | **[Meilisearch](https://github.com/meilisearch/meilisearch)** | Search & Data Infra | Rust (`milli`, LMDB) | ![Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=flat-square&color=38bdf8) | MIT (core) | [Read guide →](./tools/search-data/meilisearch.md) |
 | **[NVIDIA NOCA](https://github.com/NVIDIA/NOCA)** | AI Agents & Desktop | Go CLI, Python (OpenShell) | ![Stars](https://img.shields.io/github/stars/NVIDIA/NOCA?style=flat-square&color=38bdf8) | Apache-2.0 | [Read guide →](./tools/ai-agents/noca.md) |
 | **[OpenTick](https://github.com/RitOnchain/opentick)** | Finance & Systems | Anthropic Rattle, Canvas | ![Stars](https://img.shields.io/github/stars/RitOnchain/opentick?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/finance-systems/opentick.md) |
+| **[RustyRAR](https://github.com/Sujalx77/Rustyrar)** | Desktop & OS Utilities | Rust, Tauri v2, React | ![Stars](https://img.shields.io/github/stars/Sujalx77/Rustyrar?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/desktop-os/rustyrar.md) |
 | **[Rustyard](https://github.com/rustyardorg/rustyard)** | Design & Dev Tools | Rust (native GPU + MCP) | ![Stars](https://img.shields.io/github/stars/rustyardorg/rustyard?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/design-dev/rustyard.md) |
 | **[simdjson](https://github.com/simdjson/simdjson)** | Performance & Core | C++ (SIMD, single-header) | ![Stars](https://img.shields.io/github/stars/simdjson/simdjson?style=flat-square&color=38bdf8) | Apache-2.0 / MIT | [Read guide →](./tools/performance-core/simdjson.md) |
 | **[Stremflix-rs](https://github.com/theoneand33/stremflix-rs)** | Desktop & OS Utilities | Rust (`egui`, `libmpv`) | ![Stars](https://img.shields.io/github/stars/theoneand33/stremflix-rs?style=flat-square&color=38bdf8) | GPL-3.0 | [Read guide →](./tools/desktop-os/stremflix-rs.md) |
@@ -326,12 +327,30 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 
 ---
 
+### 15. RustyRAR — *Fast, Memory-Safe Archive Manager in Rust*
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="https://raw.githubusercontent.com/Sujalx77/Rustyrar/main/.github/assets/hero.png" alt="RustyRAR archive explorer screenshot" width="100%" />
+    </td>
+    <td width="54%" valign="top">
+      <strong>Multi-threaded desktop &amp; CLI archive manager built with Rust and Tauri v2 (plus native Linux <code>eframe</code>).</strong> Zero ads, zero telemetry.<br /><br />
+      • Supports <strong>ZIP, 7Z, RAR (extract), TAR, GZ, ZST</strong> + AES-256 encryption<br />
+      • Compact standalone extraction box, Quick Look preview &amp; <strong>Zip-Slip</strong> protection<br />
+      • Per-user (<code>HKCU</code>) Windows Explorer context menu with Pause/Resume &amp; ETA<br /><br />
+      <a href="./tools/desktop-os/rustyrar.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Browse by Category
 
 - 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md) · [NVIDIA NOCA](./tools/ai-agents/noca.md)
 - 🛡️ **[AI Safety & Red-Teaming](./tools/ai-safety/)** — [JailbreakSkill](./tools/ai-safety/jailbreakskill.md)
 - 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md) · [Holo Card Studio](./tools/design-dev/holo-card-studio.md) · [Rustyard](./tools/design-dev/rustyard.md) · [Watchexec](./tools/design-dev/watchexec.md)
-- 🖥️ **[Desktop & OS Utilities](./tools/desktop-os/)** — [Stremflix-rs](./tools/desktop-os/stremflix-rs.md) · [Win-Lite](./tools/desktop-os/win-lite.md) · [WinRust](./tools/desktop-os/winrust.md)
+- 🖥️ **[Desktop & OS Utilities](./tools/desktop-os/)** — [RustyRAR](./tools/desktop-os/rustyrar.md) · [Stremflix-rs](./tools/desktop-os/stremflix-rs.md) · [Win-Lite](./tools/desktop-os/win-lite.md) · [WinRust](./tools/desktop-os/winrust.md)
 - 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md) · [Vibe-Trading](./tools/finance-systems/vibe-trading.md)
 - ⚡ **[Performance & Core Libraries](./tools/performance-core/)** — [simdjson](./tools/performance-core/simdjson.md)
 - 🔍 **[Search & Data Infrastructure](./tools/search-data/)** — [Meilisearch](./tools/search-data/meilisearch.md)
