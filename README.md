@@ -5,7 +5,7 @@
 <br />
 <br />
 
-[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-12-38bdf8?style=for-the-badge)](README.md#catalog-overview)
+[![Tools Indexed](https://img.shields.io/badge/Tools%20Indexed-13-38bdf8?style=for-the-badge)](README.md#catalog-overview)
 [![Categories](https://img.shields.io/badge/Categories-7-818cf8?style=for-the-badge)](README.md#browse-by-category)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-fbbf24?style=for-the-badge)](CONTRIBUTING.md)
@@ -39,6 +39,7 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Antidraw](https://github.com/AntidrawHQ/antidraw)** | Design & Dev Tools | TypeScript, Electron, React | ![Stars](https://img.shields.io/github/stars/AntidrawHQ/antidraw?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/design-dev/antidraw.md) |
 | **[Freefall](https://github.com/walidboulanouar/freefall)** | AI Agents & Desktop | Swift / SwiftUI, Python | ![Stars](https://img.shields.io/github/stars/walidboulanouar/freefall?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/ai-agents/freefall.md) |
+| **[Holo Card Studio](https://github.com/EverettFish/holo-card-studio)** | Design & Dev Tools | Python, Blender, Three.js | ![Stars](https://img.shields.io/github/stars/EverettFish/holo-card-studio?style=flat-square&color=38bdf8) | MIT | [Read guide →](./tools/design-dev/holo-card-studio.md) |
 | **[JailbreakSkill](https://github.com/BattleWen/JailbreakSkill)** | AI Safety & Red-Teaming | Python 3.11+ | ![Stars](https://img.shields.io/github/stars/BattleWen/JailbreakSkill?style=flat-square&color=38bdf8) | Research | [Read guide →](./tools/ai-safety/jailbreakskill.md) |
 | **[Meilisearch](https://github.com/meilisearch/meilisearch)** | Search & Data Infra | Rust (`milli`, LMDB) | ![Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=flat-square&color=38bdf8) | MIT (core) | [Read guide →](./tools/search-data/meilisearch.md) |
 | **[NVIDIA NOCA](https://github.com/NVIDIA/NOCA)** | AI Agents & Desktop | Go CLI, Python (OpenShell) | ![Stars](https://img.shields.io/github/stars/NVIDIA/NOCA?style=flat-square&color=38bdf8) | Apache-2.0 | [Read guide →](./tools/ai-agents/noca.md) |
@@ -279,11 +280,38 @@ Hundreds of interesting repositories trend every week, but READMEs often bury th
 
 ---
 
+### 13. Holo Card Studio — *3D Blender & Three.js Holographic Cards Skill*
+<table>
+  <tr>
+    <td width="46%" valign="middle">
+      <pre>
+ Prompt / Reference Image
+   ├── text.png       (surface type)
+   ├── lineart.png    (neon contours)
+   ├── subject.png    (pops forward)
+   └── background.png (recedes back)
+          │
+          ▼
+   card.blend + Three.js Web Viewer
+      </pre>
+    </td>
+    <td width="54%" valign="top">
+      <strong>Turn one prompt or photo into an editable 3D Blender card and an interactive Three.js web page.</strong> Packaged as a lightweight <code>SKILL.md</code> agent workflow.<br /><br />
+      • Supports 4-layer <strong>Holographic Parallax</strong> &amp; 2-image <strong>Lenticular Flip</strong> modes<br />
+      • Auto-fetches official portable <strong>Blender</strong> (SHA-256 verified) if missing<br />
+      • Exports <code>card.blend</code>, GLB models, renders &amp; mobile touch-tilt web viewer<br /><br />
+      <a href="./tools/design-dev/holo-card-studio.md"><strong>Read the full technical breakdown →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Browse by Category
 
 - 🤖 **[AI Agents & Desktop Automation](./tools/ai-agents/)** — [Freefall](./tools/ai-agents/freefall.md) · [NVIDIA NOCA](./tools/ai-agents/noca.md)
 - 🛡️ **[AI Safety & Red-Teaming](./tools/ai-safety/)** — [JailbreakSkill](./tools/ai-safety/jailbreakskill.md)
-- 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md) · [Rustyard](./tools/design-dev/rustyard.md) · [Watchexec](./tools/design-dev/watchexec.md)
+- 🎨 **[Design & Developer Tools](./tools/design-dev/)** — [Antidraw](./tools/design-dev/antidraw.md) · [Holo Card Studio](./tools/design-dev/holo-card-studio.md) · [Rustyard](./tools/design-dev/rustyard.md) · [Watchexec](./tools/design-dev/watchexec.md)
 - 🖥️ **[Desktop & OS Utilities](./tools/desktop-os/)** — [Win-Lite](./tools/desktop-os/win-lite.md) · [WinRust](./tools/desktop-os/winrust.md)
 - 📈 **[Finance, Trading & Systems](./tools/finance-systems/)** — [OpenTick](./tools/finance-systems/opentick.md) · [Vibe-Trading](./tools/finance-systems/vibe-trading.md)
 - ⚡ **[Performance & Core Libraries](./tools/performance-core/)** — [simdjson](./tools/performance-core/simdjson.md)
