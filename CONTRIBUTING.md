@@ -11,6 +11,7 @@ open-source-radar/
 │   ├── ai-agents/            # Voice, desktop, and autonomous agent frameworks
 │   ├── ai-safety/            # Red-teaming, evals, and model robustness tools
 │   ├── design-dev/           # Product design, prototyping, and developer tools
+│   ├── desktop-os/           # Native desktop shells, file managers, and OS utilities
 │   ├── finance-systems/      # Trading, charting, and verified financial systems
 │   ├── performance-core/     # High-throughput parsers, runtimes, and core libs
 │   └── search-data/          # Search engines, vector stores, and data infra
